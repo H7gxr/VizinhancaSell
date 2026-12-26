@@ -23,7 +23,7 @@ RNF03 - O usuario só podera ver dados sobre sua conta, não a dos outros.
 
 ## Regras de negócio
 RN01 - Uma pessoa pode ver "Minhas compras" ou "Minhas vendas" dela mesma, mas não de outras.
-RN02 - Um comprador pode acompanhar seu pedido através do status do pedido.
+RN02 - Um comprador pode acompanhar seu pedido através do status do pedido.clear
 RN03 - O vendedor deverá aceitar o pedido!
 
 ## Duvidas para o cliente
