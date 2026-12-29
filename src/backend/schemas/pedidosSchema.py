@@ -1,13 +1,10 @@
-from itertools import count
 from pydantic import BaseModel, Field
 
-contador = count(start=1)
-
 class Pedidos(BaseModel):
-    id: int = Field(default_factory= lambda: next(contador))
+    id: int
     #usuario: Usuario 
     #produto: Produto
-    quantidade: int
+    quantidade: int = Field(gt=0)
     entrega: bool
     endereco: str
     observacoes: str | None = 'Sem observações!'
